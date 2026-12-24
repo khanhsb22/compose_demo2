@@ -23,6 +23,12 @@ compose.desktop {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
             packageName = "com.example.demo2"
             packageVersion = "1.0.0"
+            windows {
+                menuGroup = "Demo2"
+                upgradeUuid = "f3e5c1d0-9b8a-4c6e-9f3e-5c1d09b8a4c6"
+                shortcut = true
+                menu = true
+            }
         }
     }
 }
